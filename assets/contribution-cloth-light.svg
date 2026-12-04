@@ -414,7 +414,7 @@
 <rect x="1030" y="295" width="14" height="14" rx="3" fill="#e48aa8" stroke="rgba(21,24,27,.09)"/>
 <rect x="1050" y="295" width="14" height="14" rx="3" fill="#f2551d" stroke="rgba(21,24,27,.09)"/>
 <text x="1074" y="306" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="12" fill="#8b9299">More</text>
-<text x="60" y="306" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="12" fill="#8b9299">Selected public repositories · default branches · UTC · Updated 2026-12-03.</text>
+<text x="60" y="306" font-family="Archivo,Helvetica,Arial,sans-serif" font-size="12" fill="#8b9299">Selected public repositories · default branches · UTC · Updated 2026-12-04.</text>
 </g>
 <rect x=".5" y=".5" width="1199" height="329" rx="21.5" fill="none" stroke="#cdd2d7" stroke-opacity=".7"/>
 </svg>
