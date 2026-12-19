@@ -12,9 +12,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg"><img src="assets/title-about-light.svg" alt="About" width="100%"></picture>
 
-Graphics engineer with an M.S. in Computer Engineering from Hansung University (2026). I work where **physics-based simulation**, **GPU computing** and **real-time rendering** meet: soft-body deformation with Position-Based Dynamics, CUDA parallel resampling, volume rendering of CT and NeRF data, and the Qt tools that tie them together.
+Software engineer working in **C/C++**, with an M.S. in Computer Engineering from Hansung University (2026). I design and build performance-critical software: in my research that meant restructuring a GPU physics solver to compute only where needed (up to **10.77×** faster), integrating new constraints into an existing C/C++/CUDA engine, and tying it all together in Qt tools.
 
-물리 시뮬레이션과 볼륨 렌더링을 연구해 온 그래픽스 개발자입니다. 3D 데이터 처리부터 GPU 병렬 연산, 렌더링, Qt GUI까지 하나의 소프트웨어로 연결합니다.
+C/C++로 성능이 중요한 소프트웨어를 설계·구현해 온 개발자입니다. 연구에서 데이터 처리, GPU 병렬 연산, 렌더링, Qt GUI까지 하나의 소프트웨어로 연결하며 구조 설계와 성능 최적화를 다뤘습니다.
 
 <br>
 
