@@ -1,4 +1,4 @@
-<a href="https://soz1p.github.io/jeon-sojin-portfolio/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Jeon Sojin, Graphics Engineer. From data to simulation, from simulation to visualization." width="100%"></picture></a>
+<a href="https://soz1p.github.io/jeon-sojin-portfolio/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Jeon Sojin, Software Engineer (C/C++). Facing the unknown is what moves me." width="100%"></picture></a>
 
 <p align="center">
 <a href="https://soz1p.github.io/jeon-sojin-portfolio/?lang=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-en-dark.svg"><img src="assets/btn-portfolio-en-light.svg" alt="Portfolio (English)" width="auto" height="42"></picture></a>
