@@ -12,9 +12,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg"><img src="assets/title-about-light.svg" alt="About" width="100%"></picture>
 
-Software engineer working in **C/C++ and CUDA**, with an M.S. in Computer Engineering from Hansung University (Aug 2026). I process 3D medical image volumes such as CT: voxel resampling and interpolation, volume rendering and GPU parallel algorithms. In my thesis I restructured a GPU solver to correct only the blocks a deformation reaches, making each PBD correction iteration up to **10.77×** faster than full-domain correction, and I report where that gain shrinks as well.
+Software engineer working in **C/C++**, with an M.S. in Computer Engineering from Hansung University (Aug 2026). I design and build performance-critical software, from data processing and GPU computing to rendering and Qt tools. In my thesis I restructured a GPU solver to compute only where needed, making each PBD correction iteration up to **10.77×** faster than full-domain correction, and I measured where that gain shrinks as well.
 
-C++와 CUDA로 CT 같은 3차원 의료영상 볼륨을 처리해 온 개발자입니다. 복셀 리샘플링과 보간, 볼륨 렌더링, GPU 병렬 알고리즘을 구현하고, Qt 실험 도구로 처리 시간과 결과를 함께 검증했습니다.
+C/C++로 성능이 중요한 소프트웨어를 설계·구현해 온 개발자입니다. 데이터 처리, GPU 병렬 연산, 렌더링, Qt GUI까지 하나의 소프트웨어로 연결하고, 처리 시간과 결과를 함께 검증해 왔습니다.
 
 <br>
 
@@ -102,8 +102,7 @@ C++와 CUDA로 CT 같은 3차원 의료영상 볼륨을 처리해 온 개발자�
 | **Physics simulation** | PBD · HP-ChainMail · STC · distance / volume / dihedral constraints · active-block correction |
 | **GPU computing** | CUDA kernels · parallel constraint projection · 3D textures · float4 RGBA sampling · parallel resampling |
 | **3D graphics** | Volume rendering · ray casting · GLSL · geometry and camera transforms · multiview rendering |
-| **Medical image data** | CT voxel volumes · HU transfer functions · skin boundary detection · trilinear resampling |
-| **Other 3D data** | NeRF RGBA volumes · physics-grid integration |
+| **3D data** | CT voxel volumes · NeRF RGBA volumes · transfer functions · trilinear resampling · physics-grid integration |
 | **Applications** | Qt architecture and modularization · GLFW / ImGui · Unity / C# |
 
 <br>
